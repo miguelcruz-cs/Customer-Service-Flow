@@ -82,8 +82,6 @@ AI supported drafting and production. The operational logic, prioritization and 
 
 ## About
 
-**Miguel Cruz**: Support, quality and enablement · Montreal, QC
+**Miguel Cruz** · Product Support · QA · Enablement · Montreal, QC
 
-- Portfolio: [mpascualcruz.com](https://mpascualcruz.com)
-- LinkedIn: [linkedin.com/in/miguelangelpcruz](https://linkedin.com/in/miguelangelpcruz)
-- GitHub: [github.com/miguelcruz-cs](https://github.com/miguelcruz-cs)
+[mpascualcruz.com](https://mpascualcruz.com) · [LinkedIn](https://www.linkedin.com/in/mpascualcruz/) · [GitHub](https://github.com/miguelcruz-cs)
